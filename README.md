@@ -51,6 +51,17 @@ object ApiDetails {
 }
 
 ```
+> **Pass in required body in order to properly hit this api endpoint**
+```
+interface PlacesTXTSearchApi {
+
+    @POST(ApiDetails.ENDPOINT_PLACES_TXT_SEARCH)
+    suspend fun getPlacesBasedOnText(
+        @Body request: PlacesTextSearchRequestModel
+    ): PlacesSearchTextModel
+}
+```
+
 
 
 ## Video
